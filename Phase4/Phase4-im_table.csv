@@ -1,0 +1,59 @@
+k,name,imodulon_name,regulator,function_description,category,explained_variance,exp_var,precision,recall,f1_score,num_genes,n_genes,n_conditions
+0,Unc1,Unc1,Unknown,Unknown,Uncharacterized,0.007686784,0.007686784,,,0,1,1,0
+1,Unc2,Unc2,Unknown,Unknown,Uncharacterized,0.003425389,0.003425389,,,0,1,1,0
+2,TetR transcriptional regulator,TetR transcriptional regulator,Unknown,TetR-family regulatory hub representing condition-dependent transcriptional control of downstream genes,Stress and Adaptation,0.002827881,0.002827881,,,0,1,1,0
+3,Prophage regulatory,Prophage regulatory,Ogr,Stress‑responsive prophage regulatory module that is activated across multiple stress and inhibitory conditions.,Phage and Mobile Elements,0.008858568,0.008858568,,,0,10,10,0
+4,Rnf membrane bioenergetics,Rnf membrane bioenergetics,Unknown,coordinating the Rnf ion-translocating electron transport complex with hopanoid-associated and outer membrane proteins involved in membrane structure and energy coupling.,Energy and Central Metabolism,0.004285931,0.004285931,,,0,33,33,0
+5,Ethanologenic central carbon flux,Ethanologenic central carbon flux,RpoD,"Central carbon metabolism module encompassing the Entner–Doudoroff pathway, ATP generation, and ethanologenic flux across diverse conditions",Energy and Central Metabolism,0.019081481,0.019081481,,,0,71,71,0
+6,Unc3,Unc3,Unknown,Unknown,Uncharacterized,0.001915975,0.001915975,,,0,1,1,0
+7,Sulfate and cofactor uptake,Sulfate and cofactor uptake,Unknown,"regulates sulfate activation, nitrate/sulfonate/bicarbonate uptake, and outer-membrane cobalamin import, thereby supporting cellular sulfur acquisition and cofactor metabolism under varying inorganic anion availability.",Cofactor and Metal Metabolism,0.006006056,0.006006056,,,0,8,8,0
+8,Membrane redox,Membrane redox,Unknown,"Coordinates membrane, redox, and nucleic acid maintenance functions associated with cellular integrity under stress conditions.",Stress and Adaptation,0.002278097,0.002278097,,,0,44,44,0
+9,Nif associated cellular maintenance,Nif associated cellular maintenance,Unknown,"Links Nif-associated functions with translation quality control, DNA repair, and membrane redox processes supporting cellular integrity during nitrogen fixation",Nitrogen Metabolism,0.004602963,0.004602963,,,0,33,33,0
+10,Bfd,Bfd,Unknown,Unknown,Uncharacterized,0.006764215,0.006764215,,,0,1,1,0
+11,Unc4,Unc4,Unknown,Unknown,Uncharacterized,0.00573839,0.00573839,,,0,1,1,0
+12,Unc5,Unc5,Unknown,Unknown,Uncharacterized,0.004029557,0.004029557,,,0,1,1,0
+13,Ribosome and translation,Ribosome and translation,Unknown,Growth‑associated ribosome and translation module that adjusts protein synthesis capacity across diverse environmental and stress conditions.,Translation,0.042592835093716586,0.042592835093716586,,,0,47,47,0
+14,Cell wall remodeling,Cell wall remodeling,Unknown,"coordinately regulates peptidoglycan hydrolases and related cell envelope proteins, likely facilitating cell wall turnover and structural adaptation under changing growth or stress conditions.",Cell Envelope and Transport,0.004671456,0.004671456,,,0,8,8,0
+15,Nitrogen fixation,Nitrogen fixation,NifA,Molybdenum‑dependent nitrogen fixation module enabling atmospheric N₂ assimilation under nitrogen‑limiting conditions.,Nitrogen Metabolism,0.019559417730432793,0.019559417730432793,,,0,21,21,0
+16,RpmJ,RpmJ,Unknown,Unknown,Uncharacterized,0.005383799,0.005383799,,,0,1,1,0
+17,Unc6,Unc6,Unknown,Unknown,Uncharacterized,0.001674209,0.001674209,,,0,1,1,0
+18,Aat,Aat,Unknown,Unknown,Uncharacterized,0.003253453,0.003253453,,,0,1,1,0
+19,Unc7,Unc7,Unknown,Unknown,Uncharacterized,0.002097257,0.002097257,,,0,1,1,0
+20,Restriction modification,Restriction modification,Unknown,Type I restriction–modification system for host DNA protection and foreign DNA defense; activation context unclear.,Phage and Mobile Elements,0.099073638,0.099073638,,,0,34,34,0
+21,Methionine SAM cycle,Methionine SAM cycle,Unknown,"Coordinates methionine synthesis, S-adenosylmethionine production, and homocysteine recycling to modulate cellular methylation capacity and one-carbon metabolism.",Nitrogen Metabolism,0.002373053,0.002373053,,,0,6,6,0
+22,Unc8,Unc8,Unknown,Unknown,Uncharacterized,0.003416504,0.003416504,,,0,1,1,0
+23,Adaptive response,Adaptive response,Unknown,Broadly tuning cellular physiology to changes in energy and nitrogen status,Stress and Adaptation,0.003120042,0.003120042,,,0,35,35,0
+24,Unc9,Unc9,Unknown,Unknown,Uncharacterized,0.004571863,0.004571863,,,0,1,1,0
+25,Heat and proteotoxic stress,Heat and proteotoxic stress,HrcA,"Integrated heat and envelope stress response module for protein quality control, damaged protein degradation, and redox homeostasis under diverse stress conditions.",Stress and Adaptation,0.055000098473901526,0.055000098473901526,,,0,55,55,0
+26,Unc10,Unc10,Unknown,Unknown,Uncharacterized,0.008279377,0.008279377,,,0,1,1,0
+27,Unc11,Unc11,Unknown,Unknown,Uncharacterized,0.001544079,0.001544079,,,0,1,1,0
+28,Unc12,Unc12,Unknown,Unknown,Uncharacterized,0.002601278,0.002601278,,,0,1,1,0
+29,Unc13,Unc13,Unknown,Unknown,Uncharacterized,0.003184264,0.003184264,,,0,1,1,0
+30,Unc14,Unc14,Unknown,Unknown,Uncharacterized,0.005051065,0.005051065,,,0,1,1,0
+31,Sugar phosphate transport,Sugar phosphate transport,Unknown,sugar-phosphate transport module for uptake of phosphorylated carbohydrates.,Cell Envelope and Transport,0.006165181,0.006165181,,,0,2,2,0
+32,Unc15,Unc15,Unknown,Unknown,Uncharacterized,0.001243524,0.001243524,,,0,1,1,0
+33,Nitrogen assimilation,Nitrogen assimilation,Unknown,metabolic regulatory imodulon that coordinates glutamine–glutamate and branched‑chain amino acid biosynthesis in response to changes in nitrogen availability,Nitrogen Metabolism,0.007491128,0.007491128,,,0,22,22,0
+34,Cobalamin transport,Cobalamin transport,Unknown,TonB‑dependent receptor‑mediated nutrient uptake module across diverse environmental and nutrient conditions.,Cofactor and Metal Metabolism,0.009814728,0.009814728,,,0,46,46,0
+35,Ribosome protein operon,Ribosome protein operon,Unknown,Growth‑associated ribosomal translation module whose activity decreases in several stress and inhibitory conditions.,Translation,0.036263745743496445,0.036263745743496445,,,0,50,50,0
+36,Multidrug efflux regulation,Multidrug efflux regulation,Unknown,"comprising an RND-family tripartite efflux pump and an oppositely weighted TetR-family transcriptional regulator, suggesting TetR-mediated control of efflux-mediated resistance and cell envelope protection under various stress conditions.",Multidrug Resistance,0.002689154,0.002689154,,,0,4,4,0
+37,Outer membrane autotransporter,Outer membrane autotransporter,Fur,Protein secretion module supporting extracellular export and outer membrane surface display.,Cell Envelope and Transport,0.011585589672765573,0.011585589672765573,,,0,7,7,0
+38,Sugar acid metabolism,Sugar acid metabolism,Unknown,"coordinating enzymes for processing sugar-derived acids and nucleotide-diphosphate sugars, along with transport and redox functions involved in adaptation to carbohydrate-derived substrates.",Energy and Central Metabolism,0.004578674,0.004578674,,,0,7,7,0
+39,Unc16,Unc16,Unknown,Unknown,Uncharacterized,0.003517068,0.003517068,,,0,1,1,0
+40,FliA,FliA,FliA,FliA‑regulated flagellar assembly module controlling motility and contributing to chemotactic behavior.,Stress and Adaptation,0.01443188,0.01443188,0.8421052631578947,0.47058823529411764,0.6037735849056604,19,19,0
+41,Fur,Fur,Unknown,Unknown,Uncharacterized,0.002197288,0.002197288,,,0,1,1,0
+42,Iron uptake and siderophore transport,Iron uptake and siderophore transport,Unknown,Iron uptake and homeostasis module mediating Fe³⁺ siderophore and Fe²⁺ transport across diverse environmental and stress conditions.,Cofactor and Metal Metabolism,0.011184941078278943,0.011184941078278943,,,0,8,8,0
+43,Prophage assembly,Prophage assembly,Unknown,Temperate prophage virion assembly and structural component biosynthesis.,Phage and Mobile Elements,0.044068082,0.044068082,,,0,12,12,0
+44,Cellular growth and homeostasis,Cellular growth and homeostasis,Unknown,"growth-associated regulatory module linking transcriptional control, RNA modification, and nucleotide and cofactor metabolism to cellular homeostasis across diverse conditions.",Stress and Adaptation,0.002043549,0.002043549,,,0,40,40,0
+45,Unc17,Unc17,Unknown,Unknown,Uncharacterized,0.003748618,0.003748618,,,0,1,1,0
+46,Fe S cluster,Fe S cluster,Rrf2,"Fe S cluster assembly, thioredoxin/glutathione redox systems, and ROS detoxification module that helps maintain cellular redox balance during oxidative and metabolic stress.",Cofactor and Metal Metabolism,0.010879729445016695,0.010879729445016695,,,0,37,37,0
+47,Mobile element and stress defense,Mobile element and stress defense,Unknown,"Plasmid stability and stress‑associated defense module containing multidrug transporters, partitioning factors, and toxin–antitoxin systems that may contribute to plasmid maintenance under specific conditions.",Phage and Mobile Elements,0.017143471019580803,0.017143471019580803,,,0,35,35,0
+48,Unc18,Unc18,Unknown,Unknown,Uncharacterized,0.012287578308387781,0.012287578308387781,,,0,1,1,0
+49,Unc19,Unc19,Unknown,Unknown,Uncharacterized,0.000868753,0.000868753,,,0,1,1,0
+50,Levansucrase and prophage,Levansucrase and prophage,Unknown,Levansucrase‑mediated levan and fructooligosaccharide biosynthesis module linked to sucrose metabolism and exopolysaccharide production,Phage and Mobile Elements,0.023777835041289053,0.023777835041289053,,,0,22,22,0
+51,Motility chemotaxis control,Motility chemotaxis control,Unknown,"Environmental adaptation that coordinately regulates flagellum-based motility and chemotaxis, outer-membrane carbohydrate transport, and growth suppression under stress conditions",Stress and Adaptation,0.006165884,0.006165884,,,0,14,14,0
+52,Aerobic redox metabolism,Aerobic redox metabolism,Unknown,ROS detoxification and oxidative stress response module that supports aerobic growth and stress tolerance across diverse environmental conditions.,Energy and Central Metabolism,0.027723135540491217,0.027723135540491217,,,0,34,34,0
+53,Assimilatory sulfate reduction,Assimilatory sulfate reduction,Unknown,"Assimilatory sulfate reduction pathway converting extracellular sulfate to sulfide via sequential activation and reduction steps, providing reduced sulfur for cysteine and methionine biosynthesis.",Cofactor and Metal Metabolism,0.006724163,0.006724163,,,0,14,14,0
+54,Multidrug efflux and membrane adaptation,Multidrug efflux and membrane adaptation,Unknown,"multidrug efflux and membrane adaptation module coordinating transport, detoxification, and membrane-associated metabolic functions.",Multidrug Resistance,0.004025968,0.004025968,,,0,27,27,0
+55,Metal ion uptake,Metal ion uptake,Unknown,uter-membrane metal and inorganic ion transport and resistance module involving receptor proteins and MerC-mediated detoxification.,Cofactor and Metal Metabolism,0.003316695,0.003316695,,,0,9,9,0
+56,Sulfate activation and reduction,Sulfate activation and reduction,Unknown,"Assimilatory sulfate reduction pathway converting extracellular sulfate to sulfide via sequential activation and reduction steps, providing reduced sulfur for cysteine and methionine biosynthesis.",Cofactor and Metal Metabolism,0.009061902,0.009061902,,,0,19,19,0
+57,Unc20,Unc20,Unknown,Unknown,Uncharacterized,0.002414929,0.002414929,,,0,1,1,0

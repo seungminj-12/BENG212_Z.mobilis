@@ -1,0 +1,59 @@
+imodulon_k,imodulon_name,threshold
+0,Unc1,0.2532502307389036
+1,Unc2,0.45078677399012723
+2,TetR transcriptional regulator,0.40467972498879756
+3,Prophage regulatory,0.11316065187373991
+4,Rnf membrane bioenergetics,0.065820515
+5,Ethanologenic central carbon flux,0.048390708
+6,Unc3,0.40411085546908476
+7,Sulfate and cofactor uptake,0.2090443966950215
+8,Membrane redox,0.062942921
+9,Nif associated cellular maintenance,0.068460079
+10,Bfd,0.3310096113365968
+11,Unc4,0.2935183875068156
+12,Unc5,0.45280565213593504
+13,Ribosome and translation,0.056525191106216455
+14,Cell wall remodeling,0.11499720182495665
+15,Nitrogen fixation,0.08532441
+16,RpmJ,0.3167435951101361
+17,Unc6,0.35877675079283333
+18,Aat,0.25862694898370836
+19,Unc7,0.4302317247141563
+20,Restriction modification,0.10607453718856545
+21,Methionine SAM cycle,0.11808349946782501
+22,Unc8,0.4725574745286447
+23,Adaptive response,0.060636779
+24,Unc9,0.35031535982890255
+25,Heat and proteotoxic stress,0.058487436
+26,Unc10,0.40685248284865155
+27,Unc11,0.39757382221907167
+28,Unc12,0.44767148849805866
+29,Unc13,0.41478590491425965
+30,Unc14,0.4148881239403158
+31,Sugar phosphate transport,0.27987230218661596
+32,Unc15,0.32987175992905166
+33,Nitrogen assimilation,0.083444699
+34,Cobalamin transport,0.062332777
+35,Ribosome protein operon,0.058366715
+36,Multidrug efflux regulation,0.24484601580009502
+37,Outer membrane autotransporter,0.1418612389212911
+38,Sugar acid metabolism,0.1167202119237267
+39,Unc16,0.32704209926622607
+40,FliA,0.090432568
+41,Fur,0.3274022882634448
+42,Iron uptake and siderophore transport,0.1986678785047633
+43,Prophage assembly,0.1862544409134422
+44,Cellular growth and homeostasis,0.064085181
+45,Unc17,0.4168435086431039
+46,Fe S cluster,0.069300786
+47,Mobile element and stress defense,0.06877202
+48,Unc18,0.43274259151229666
+49,Unc19,0.4512015995309204
+50,Levansucrase and prophage,0.14690174881900875
+51,Motility chemotaxis control,0.0768654
+52,Aerobic redox metabolism,0.083472282
+53,Assimilatory sulfate reduction,0.087479934
+54,Multidrug efflux and membrane adaptation,0.069942407
+55,Metal ion uptake,0.09383784
+56,Sulfate activation and reduction,0.068252247
+57,Unc20,0.2895051207727617
